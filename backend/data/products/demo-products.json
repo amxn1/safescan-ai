@@ -1,0 +1,79 @@
+[
+  {
+    "barcode": "8901030895123",
+    "name": "HydraBalance Niacinamide Barrier Serum",
+    "brand": "DermaClarity (Sample Catalog)",
+    "category": "skincare",
+    "manufacturer": "Sample Personal Care Labs",
+    "image": "",
+    "ingredients": [
+      "Aqua",
+      "Niacinamide",
+      "Glycerin",
+      "Sodium Hyaluronate",
+      "Phenoxyethanol",
+      "Citric Acid",
+      "Parfum"
+    ],
+    "source": "SafeScan Curated Demo Catalog",
+    "completenessScore": 84,
+    "isDemoProduct": true
+  },
+  {
+    "barcode": "8901234567890",
+    "name": "FizzZero Citrus Sparkling Beverage",
+    "brand": "SparklePure (Sample Catalog)",
+    "category": "food",
+    "manufacturer": "Sample Beverage Co.",
+    "image": "",
+    "ingredients": [
+      "Water",
+      "Citric Acid",
+      "Aspartame",
+      "Sodium Benzoate",
+      "Tartrazine"
+    ],
+    "source": "SafeScan Curated Demo Catalog",
+    "completenessScore": 88,
+    "isDemoProduct": true
+  },
+  {
+    "barcode": "8904567890123",
+    "name": "ScalpClear Salicylic Anti-Dandruff Shampoo",
+    "brand": "TrichologyLab (Sample Catalog)",
+    "category": "haircare",
+    "manufacturer": "Sample Haircare Formulations",
+    "image": "",
+    "ingredients": [
+      "Aqua",
+      "Sodium Laureth Sulfate",
+      "Cocamidopropyl Betaine",
+      "Salicylic Acid",
+      "Glycerin",
+      "Phenoxyethanol",
+      "Citric Acid",
+      "Parfum"
+    ],
+    "source": "SafeScan Curated Demo Catalog",
+    "completenessScore": 86,
+    "isDemoProduct": true
+  },
+  {
+    "barcode": "0000000000999",
+    "name": "[DEMO] Sample Regulatory Screening Lotion",
+    "brand": "SafeScan Demonstration Brand",
+    "category": "cosmetics",
+    "manufacturer": "Synthetic Demo Lab",
+    "image": "",
+    "ingredients": [
+      "Aqua",
+      "Glycerin",
+      "Sample Substance A",
+      "Phenoxyethanol",
+      "Niacinamide"
+    ],
+    "source": "SafeScan Demonstration Dataset",
+    "completenessScore": 92,
+    "isDemoProduct": true
+  }
+]

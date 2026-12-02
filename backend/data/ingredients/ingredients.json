@@ -1,0 +1,574 @@
+[
+  {
+    "identifier": "aqua",
+    "name": "Water (Aqua)",
+    "normalizedName": "Aqua",
+    "aliases": ["water", "aqua", "purified water", "eau", "aqua/water"],
+    "casNumber": "7732-18-5",
+    "insOrENumber": null,
+    "category": "Solvent",
+    "function": "Solvent and base carrier in formulations",
+    "description": "Purified water serving as the primary aqueous vehicle in skincare, haircare, cosmetics, and beverage products.",
+    "knownEvidenceNotes": "Generally recognized as a baseline formulation solvent with no statutory concentration cap.",
+    "potentialConcerns": [],
+    "sources": ["ev-pubchem-water", "ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "glycerin",
+    "name": "Glycerin",
+    "normalizedName": "Glycerin",
+    "aliases": ["glycerin", "glycerine", "glycerol", "e422", "ins 422"],
+    "casNumber": "56-81-5",
+    "insOrENumber": "E422 / INS 422",
+    "category": "Humectant",
+    "function": "Humectant and skin-conditioning agent; food humectant",
+    "description": "A hygroscopic polyol used to retain moisture in skin and hair formulations and as a food additive.",
+    "knownEvidenceNotes": "Widely used humectant with low systemic toxicity in topical use.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Very Dry / Compromised Skin in Arid Climates",
+        "summary": "At very high concentrations without occlusive moisturizers in low-humidity air, humectants can feel mildly tacky or draw surface moisture; generally well tolerated in standard formulations.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db", "ev-cir-glycerin"],
+    "verified": true
+  },
+  {
+    "identifier": "niacinamide",
+    "name": "Niacinamide",
+    "normalizedName": "Niacinamide",
+    "aliases": ["niacinamide", "nicotinamide", "vitamin b3"],
+    "casNumber": "98-92-0",
+    "insOrENumber": null,
+    "category": "Active",
+    "function": "Skin-conditioning and barrier-support ingredient",
+    "description": "Water-soluble amide form of Vitamin B3 commonly used in leave-on skincare and haircare.",
+    "knownEvidenceNotes": "Cosmetic literature commonly studies concentrations between 2% and 5% for barrier support; higher concentrations may cause transient flushing or mild irritation in sensitive skin.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Sensitive or Reactive Skin / Rosacea-Prone Skin",
+        "summary": "While 2%–5% is commonly studied for barrier support, higher undisclosed concentrations (e.g., 10%+) are reported in dermatological literature to cause transient flushing, stinging, or mild irritation in sensitive or rosacea-prone skin.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db", "ev-pubmed-niacinamide"],
+    "verified": true
+  },
+  {
+    "identifier": "phenoxyethanol",
+    "name": "Phenoxyethanol",
+    "normalizedName": "Phenoxyethanol",
+    "aliases": ["phenoxyethanol", "2-phenoxyethanol", "ethylene glycol monophenyl ether"],
+    "casNumber": "122-99-6",
+    "insOrENumber": null,
+    "category": "Preservative",
+    "function": "Broad-spectrum antimicrobial preservative",
+    "description": "Aromatic ether alcohol widely used to prevent microbial growth in cosmetics, skincare, and personal care products.",
+    "knownEvidenceNotes": "SCCS safety assessment supports safe use as a preservative up to 1.0% in cosmetics; higher concentrations are restricted in EU and BIS IS 4707.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Eczema / Compromised Skin Barrier & Infant Diaper-Area Skin",
+        "summary": "Usually well tolerated at <=1.0%, though mild stinging or contact dermatitis can occur on broken/eczematous skin; EU SCCS also notes exposure consideration for leave-on nappy-area products in infants if multiple sources overlap.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-sccs-phenoxyethanol", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "salicylic-acid",
+    "name": "Salicylic Acid",
+    "normalizedName": "Salicylic Acid",
+    "aliases": ["salicylic acid", "2-hydroxybenzoic acid", "bha"],
+    "casNumber": "69-72-7",
+    "insOrENumber": null,
+    "category": "Active",
+    "function": "Keratolytic agent, exfoliant, and preservative",
+    "description": "Beta-hydroxy acid used for exfoliation, anti-dandruff haircare, acne-prone skincare, and preservation.",
+    "knownEvidenceNotes": "Regulated by concentration and product type (rinse-off hair vs leave-on skincare) and restricted for children under 3 years in several jurisdictions.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Eczema, Rosacea, Very Dry or Compromised Skin Barrier",
+        "summary": "Keratolytic exfoliation can worsen dryness, peeling, erythema, or stinging in individuals with eczema, rosacea, or an already compromised skin barrier, especially in leave-on products or when combined with other exfoliants/retinoids.",
+        "evidenceBasis": "scientific_literature"
+      },
+      {
+        "conditionOrGroup": "Children Under 3 Years & Salicylate Sensitivity",
+        "summary": "Regulatory rules in EU and India restrict use in products intended for children under 3 years of age (except specific shampoo exclusions). Individuals with aspirin/salicylate allergy should consult a clinician before extensive topical use.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-sccs-salicylic", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "methylparaben",
+    "name": "Methylparaben",
+    "normalizedName": "Methylparaben",
+    "aliases": ["methylparaben", "methyl 4-hydroxybenzoate", "e218", "ins 218"],
+    "casNumber": "99-76-3",
+    "insOrENumber": "E218 / INS 218",
+    "category": "Preservative",
+    "function": "Antimicrobial preservative",
+    "description": "Paraben ester used as a preservative in cosmetics and certain regulated formulations.",
+    "knownEvidenceNotes": "Regulated with strict concentration ceilings (0.4% single ester as acid, 0.8% ester mixtures in EU 1223/2009 Annex V).",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Paraben Contact Allergy / Damaged Skin",
+        "summary": "Generally low sensitization rate on intact skin, though allergic contact dermatitis has been documented when applied to chronic eczematous or ulcerated skin.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-lauryl-sulfate",
+    "name": "Sodium Lauryl Sulfate",
+    "normalizedName": "Sodium Lauryl Sulfate",
+    "aliases": ["sodium lauryl sulfate", "sls", "sodium dodecyl sulfate", "sds"],
+    "casNumber": "151-21-3",
+    "insOrENumber": null,
+    "category": "Surfactant",
+    "function": "Anionic surfactant, cleansing and foaming agent",
+    "description": "Strong detergent surfactant used in shampoos, body washes, toothpastes, and cleansers.",
+    "knownEvidenceNotes": "Scientific literature documents concentration- and contact-time-dependent skin/mucous membrane irritation potential, particularly in leave-on products.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Eczema (Atopic Dermatitis), Dry Skin & Compromised Barrier",
+        "summary": "SLS is a well-documented benchmark irritant in dermatology that strips stratum corneum lipids, increases transepidermal water loss, and can trigger flare-ups in eczema, xerosis, or sensitive scalp/skin.",
+        "evidenceBasis": "scientific_literature"
+      },
+      {
+        "conditionOrGroup": "Oral Aphthous Ulcers (Canker Sores) / Mucous Membranes",
+        "summary": "In oral care products, clinical studies note SLS may irritate sensitive oral mucosa and increase discomfort in people prone to recurrent aphthous ulcers.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cir-sls", "ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-laureth-sulfate",
+    "name": "Sodium Laureth Sulfate",
+    "normalizedName": "Sodium Laureth Sulfate",
+    "aliases": ["sodium laureth sulfate", "sles", "sodium lauryl ether sulfate"],
+    "casNumber": "68585-34-2",
+    "insOrENumber": null,
+    "category": "Surfactant",
+    "function": "Surfactant and cleansing agent",
+    "description": "Ethoxylated anionic surfactant generally milder than SLS in rinse-off cleansers and shampoos.",
+    "knownEvidenceNotes": "Manufacturing ethoxylation requires trace 1,4-dioxane impurity control according to cosmetic safety assessments.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Very Dry, Eczematous, or Seborrheic Skin / Scalp",
+        "summary": "Milder than SLS, yet frequent cleansing or prolonged contact without adequate rinsing can still dry or irritate compromised or eczema-prone skin.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db", "ev-cir-sles"],
+    "verified": true
+  },
+  {
+    "identifier": "cocamidopropyl-betaine",
+    "name": "Cocamidopropyl Betaine",
+    "normalizedName": "Cocamidopropyl Betaine",
+    "aliases": ["cocamidopropyl betaine", "capb"],
+    "casNumber": "61789-40-0",
+    "insOrENumber": null,
+    "category": "Surfactant",
+    "function": "Amphoteric surfactant, foam booster, and viscosity controller",
+    "description": "Derived from coconut oil fatty acids and dimethylaminopropylamine, widely used in rinse-off cleansers.",
+    "knownEvidenceNotes": "Allergic contact dermatitis reports in literature are often associated with trace manufacturing impurities (DMAPA/amidoamine) rather than pure CAPB.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Allergic Contact Dermatitis / Eyelid & Scalp Sensitivity",
+        "summary": "Reported in patch-test dermatology literature as a potential contact allergen (primarily linked to trace amidoamine/DMAPA manufacturing impurities), especially around eyelids, face, and scalp.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db", "ev-pubmed-capb"],
+    "verified": true
+  },
+  {
+    "identifier": "parfum",
+    "name": "Fragrance (Parfum)",
+    "normalizedName": "Parfum",
+    "aliases": ["parfum", "fragrance", "aroma", "perfume"],
+    "casNumber": null,
+    "insOrENumber": null,
+    "category": "Fragrance",
+    "function": "Masking and perfuming ingredient",
+    "description": "Generic umbrella label term representing proprietary fragrance mixtures unless individual allergens are disclosed.",
+    "knownEvidenceNotes": "Generic 'Parfum' does not disclose individual fragrance allergens; regulated jurisdictions require separate labeling of listed allergens above statutory thresholds.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Fragrance Allergy, Eczema, Rosacea & Sensitive Skin",
+        "summary": "Fragrance mixes are among the most common triggers of allergic contact dermatitis and irritation in eczema-prone, rosacea-prone, or reactive skin; generic 'Parfum' hides which aromatic allergens are present.",
+        "evidenceBasis": "allergen_advisory"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "titanium-dioxide",
+    "name": "Titanium Dioxide",
+    "normalizedName": "Titanium Dioxide",
+    "aliases": ["titanium dioxide", "ci 77891", "e171", "ins 171"],
+    "casNumber": "13463-67-7",
+    "insOrENumber": "CI 77891 / E171",
+    "category": "Colour",
+    "function": "Mineral UV filter, opacifying agent, and white pigment",
+    "description": "Inorganic mineral compound used in sunscreens, cosmetics, and previously or regionally in food colorings.",
+    "knownEvidenceNotes": "EFSA (2021) concluded E171 could no longer be considered safe as a food additive (banned in EU food Reg 2022/63). In cosmetics, inhalation restrictions apply to powder/spray forms.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Inhalation Exposure (Spray / Loose Powder Cosmetics)",
+        "summary": "In aerosolized sprays or loose powders, respirable titanium dioxide particles are restricted due to inhalation lung-inflammation concerns; non-spray topical creams are generally well tolerated on sensitive skin.",
+        "evidenceBasis": "regulatory_warning"
+      },
+      {
+        "conditionOrGroup": "Oral Ingestion (Food Additive E171)",
+        "summary": "EFSA (2021) could not rule out genotoxicity concerns for ingested food-grade E171, leading to its ban as a food additive in the EU.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-efsa-e171", "ev-fssai-additives"],
+    "verified": true
+  },
+  {
+    "identifier": "hydroquinone",
+    "name": "Hydroquinone",
+    "normalizedName": "Hydroquinone",
+    "aliases": ["hydroquinone", "1,4-dihydroxybenzene", "quinol"],
+    "casNumber": "123-31-9",
+    "insOrENumber": null,
+    "category": "Other regulated substance",
+    "function": "Restricted depigmenting / antioxidant substance",
+    "description": "Strongly regulated phenolic compound restricted or prohibited in over-the-counter skin-lightening cosmetics in major jurisdictions.",
+    "knownEvidenceNotes": "Prohibited in general consumer leave-on skincare in the EU (Annex II) and restricted under Indian cosmetics/drug frameworks due to ochronosis and toxicity risks.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Exogenous Ochronosis, Irritation & Sensitive/Pigmented Skin",
+        "summary": "Unsupervised or prolonged use is associated with severe irritation, rebound hyperpigmentation, and irreversible blue-black skin discoloration (exogenous ochronosis). Prohibited in OTC leave-on cosmetics in EU and India.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-fluoride",
+    "name": "Sodium Fluoride",
+    "normalizedName": "Sodium Fluoride",
+    "aliases": ["sodium fluoride", "naf"],
+    "casNumber": "7681-49-4",
+    "insOrENumber": null,
+    "category": "Active",
+    "function": "Anti-caries oral care agent",
+    "description": "Fluoride salt used in toothpaste and oral hygiene products to prevent dental caries.",
+    "knownEvidenceNotes": "Maximum fluoride concentration in OTC cosmetic oral products is typically capped at 0.15% (1500 ppm expressed as F) in EU and Indian cosmetics standards.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Young Children Under 6 (Swallowing / Dental Fluorosis)",
+        "summary": "Swallowing excess fluoride toothpaste during tooth development can contribute to dental fluorosis; regulations require pea-sized supervised brushing advisories for children under 6.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "tartrazine",
+    "name": "Tartrazine",
+    "normalizedName": "Tartrazine",
+    "aliases": ["tartrazine", "e102", "ins 102", "fd&c yellow 5", "ci 19140"],
+    "casNumber": "1934-21-0",
+    "insOrENumber": "E102 / INS 102",
+    "category": "Colour",
+    "function": "Synthetic yellow azo food and cosmetic dye",
+    "description": "Water-soluble synthetic lemon-yellow azo dye used in certain foods, beverages, and cosmetics.",
+    "knownEvidenceNotes": "Permitted only in specified food categories up to statutory limits; EU requires hyperactivity advisory labeling on foods containing E102.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Children Attention/Activity Advisory & Azo-Dye/Aspirin Sensitivity",
+        "summary": "EU food law requires an advisory warning regarding activity and attention in children; rare intolerance reactions (urticaria or bronchospasm) are reported in some aspirin-sensitive or asthma-prone individuals.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-fssai-additives", "ev-eu-food-additives"],
+    "verified": true
+  },
+  {
+    "identifier": "aspartame",
+    "name": "Aspartame",
+    "normalizedName": "Aspartame",
+    "aliases": ["aspartame", "e951", "ins 951"],
+    "casNumber": "22839-47-0",
+    "insOrENumber": "E951 / INS 951",
+    "category": "Sweetener",
+    "function": "High-intensity artificial non-nutritive sweetener",
+    "description": "Dipeptide methyl ester sweetener used in sugar-free beverages and foods.",
+    "knownEvidenceNotes": "Category-specific maximum limits apply. Products containing aspartame require Phenylketonuria (PKU) advisory labeling.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Phenylketonuria (PKU)",
+        "summary": "Contains phenylalanine and is contraindicated for individuals with Phenylketonuria (PKU); statutory PKU warning labeling is mandatory in India (FSSAI), EU, and US.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-fssai-additives", "ev-eu-food-additives", "ev-who-jrc-aspartame"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-benzoate",
+    "name": "Sodium Benzoate",
+    "normalizedName": "Sodium Benzoate",
+    "aliases": ["sodium benzoate", "e211", "ins 211", "benzoate of soda"],
+    "casNumber": "532-32-1",
+    "insOrENumber": "E211 / INS 211",
+    "category": "Preservative",
+    "function": "Antimicrobial preservative in acidic foods and cosmetics",
+    "description": "Sodium salt of benzoic acid used to inhibit yeast, mold, and bacteria.",
+    "knownEvidenceNotes": "Subject to food-category-specific limits under FSSAI/EU rules; in acidic beverages containing ascorbic acid, heat/light exposure has been studied for trace benzene formation.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Benzoate Sensitivity / Urticaria & Acidic Beverage Formulation",
+        "summary": "May provoke mild pseudoallergic skin flushing/urticaria in benzoate-sensitive individuals; in acidic drinks containing Vitamin C exposed to heat/light, trace benzene formation is monitored by regulators.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-fssai-additives", "ev-eu-cosmetics-reg"],
+    "verified": true
+  },
+  {
+    "identifier": "citric-acid",
+    "name": "Citric Acid",
+    "normalizedName": "Citric Acid",
+    "aliases": ["citric acid", "e330", "ins 330"],
+    "casNumber": "77-92-9",
+    "insOrENumber": "E330 / INS 330",
+    "category": "Acidity regulator",
+    "function": "pH adjuster, buffering agent, and chelating acidulant",
+    "description": "Weak organic tricarboxylic acid naturally occurring in citrus fruits, widely used in food and personal care.",
+    "knownEvidenceNotes": "Generally permitted at Quantum Satis (GMP); very low pH formulations can cause skin stinging.",
+    "potentialConcerns": [],
+    "sources": ["ev-fssai-additives", "ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "potassium-sorbate",
+    "name": "Potassium Sorbate",
+    "normalizedName": "Potassium Sorbate",
+    "aliases": ["potassium sorbate", "e202", "ins 202"],
+    "casNumber": "24634-61-5",
+    "insOrENumber": "E202 / INS 202",
+    "category": "Preservative",
+    "function": "Mold and yeast preservative",
+    "description": "Potassium salt of sorbic acid used in foods, beverages, and cosmetic formulations.",
+    "knownEvidenceNotes": "Subject to category-specific concentration limits in foods and cosmetic preservative annex ceilings (0.6% as sorbic acid in EU Cosmetics Reg).",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Sensitive Facial Skin (Transient Non-Immunologic Stinging)",
+        "summary": "Sorbic acid/sorbates can occasionally cause transient, non-allergic facial flushing or stinging in very sensitive skin when formulated at acidic pH.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-fssai-additives"],
+    "verified": true
+  },
+  {
+    "identifier": "tocopherol",
+    "name": "Tocopherol (Vitamin E)",
+    "normalizedName": "Tocopherol",
+    "aliases": ["tocopherol", "vitamin e", "alpha-tocopherol", "e306", "e307"],
+    "casNumber": "10191-41-0",
+    "insOrENumber": "E306 / E307",
+    "category": "Antioxidant",
+    "function": "Lipid antioxidant and skin-conditioning agent",
+    "description": "Fat-soluble vitamin antioxidant protecting oils and emulsions from oxidation.",
+    "knownEvidenceNotes": "Widely recognized antioxidant with low irritation risk at typical formulation levels.",
+    "potentialConcerns": [],
+    "sources": ["ev-cosing-db", "ev-fssai-additives"],
+    "verified": true
+  },
+  {
+    "identifier": "bht",
+    "name": "Butylated Hydroxytoluene (BHT)",
+    "normalizedName": "BHT",
+    "aliases": ["bht", "butylated hydroxytoluene", "e321", "ins 321"],
+    "casNumber": "128-37-0",
+    "insOrENumber": "E321 / INS 321",
+    "category": "Antioxidant",
+    "function": "Synthetic phenolic antioxidant",
+    "description": "Used in small amounts to prevent oxidative rancidity in oils, foods, and cosmetics.",
+    "knownEvidenceNotes": "EU SCCS (2021) recommended concentration limits in cosmetics incorporated into recent EU amendments.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Endocrine / Aggregate Exposure Limits & Sensitive Mucosa",
+        "summary": "EU SCCS assessed aggregate systemic exposure and introduced concentration caps (0.8% in creams/rinse-off, 0.1% in toothpaste, 0.001% in mouthwash) to maintain safety margins.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-sccs-bht"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-hyaluronate",
+    "name": "Sodium Hyaluronate",
+    "normalizedName": "Sodium Hyaluronate",
+    "aliases": ["sodium hyaluronate", "hyaluronic acid"],
+    "casNumber": "9067-32-7",
+    "insOrENumber": null,
+    "category": "Humectant",
+    "function": "Humectant and skin-conditioning polymer",
+    "description": "Sodium salt of hyaluronic acid capable of binding water in topical formulations.",
+    "knownEvidenceNotes": "Generally well-tolerated topical humectant with no statutory upper cosmetic limit.",
+    "potentialConcerns": [],
+    "sources": ["ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "retinol",
+    "name": "Retinol",
+    "normalizedName": "Retinol",
+    "aliases": ["retinol", "vitamin a", "retinyl palmitate"],
+    "casNumber": "68-26-8",
+    "insOrENumber": null,
+    "category": "Active",
+    "function": "Skin-conditioning and cellular turnover active",
+    "description": "Vitamin A derivative used in anti-aging and acne skincare formulations.",
+    "knownEvidenceNotes": "EU Regulation (EU) 2024/996 introduced concentration caps in cosmetics (0.3% RE in face/hand products; 0.05% RE in body lotions) with Vitamin A exposure advisory.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Eczema, Rosacea, Compromised Barrier & Sun Sensitivity",
+        "summary": "Retinoids commonly cause retinoid dermatitis (redness, peeling, burning, dryness) and heighten UV sensitivity; can worsen rosacea, eczema flares, or irritated skin if overused or unbuffered.",
+        "evidenceBasis": "scientific_literature"
+      },
+      {
+        "conditionOrGroup": "Pregnancy / Aggregate Vitamin A Exposure",
+        "summary": "Topical retinoids are generally avoided during pregnancy as a medical precaution, and EU Regulation 2024/996 mandates a Vitamin A daily-intake advisory label due to systemic Vitamin A load.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-sccs-retinol"],
+    "verified": true
+  },
+  {
+    "identifier": "sorbitol",
+    "name": "Sorbitol",
+    "normalizedName": "Sorbitol",
+    "aliases": ["sorbitol", "d-sorbitol", "e420", "ins 420"],
+    "casNumber": "50-70-4",
+    "insOrENumber": "E420 / INS 420",
+    "category": "Humectant",
+    "function": "Humectant, sweetener, and texture stabilizer",
+    "description": "Sugar alcohol used in toothpaste, skincare, and sugar-free foods to retain moisture and provide mild sweetness.",
+    "knownEvidenceNotes": "Topically well tolerated; excessive dietary ingestion of sorbitol in foods can have laxative effects.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "FODMAP / Irritable Bowel Sensitivity (Oral Food Ingestion)",
+        "summary": "In food products, sorbitol is a polyol (FODMAP) that may trigger bloating or laxative effects in sensitive individuals when consumed in large amounts; topical/toothpaste rinse-off exposure is minimal.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db", "ev-fssai-additives"],
+    "verified": true
+  },
+  {
+    "identifier": "hydrated-silica",
+    "name": "Hydrated Silica",
+    "normalizedName": "Hydrated Silica",
+    "aliases": ["hydrated silica", "silica", "silicon dioxide", "e551"],
+    "casNumber": "112926-00-8",
+    "insOrENumber": "E551",
+    "category": "Other regulated substance",
+    "function": "Mild abrasive and thickening agent",
+    "description": "Amorphous silica used in toothpaste for plaque polishing and as an absorbent/thickener in cosmetics.",
+    "knownEvidenceNotes": "Non-respirable hydrated gel silica in paste formulations is generally low-irritation; high-RDA abrasive toothpastes may irritate worn enamel or exposed dentin.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Sensitive Teeth / Enamel Wear & Gum Sensitivity",
+        "summary": "Abrasive polishing agents (especially when combined with charcoal powder) can aggravate dentin hypersensitivity or receding gums if brushed aggressively.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "activated-charcoal",
+    "name": "Activated Charcoal (Charcoal Powder)",
+    "normalizedName": "Charcoal Powder",
+    "aliases": ["charcoal powder", "activated charcoal", "activated carbon", "ci 77266"],
+    "casNumber": "7440-44-0",
+    "insOrENumber": "CI 77266",
+    "category": "Other regulated substance",
+    "function": "Adsorbent, colorant, and abrasive polishing agent",
+    "description": "Porous carbon powder used in whitening toothpastes, masks, and cleansers.",
+    "knownEvidenceNotes": "Dental literature notes charcoal toothpastes can vary in abrasivity (RDA) and may irritate sensitive gums or enamel with frequent abrasive brushing.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Sensitive Teeth, Enamel Erosion & Sensitive / Dry Skin",
+        "summary": "Charcoal particles increase mechanical abrasiveness in toothpaste (risking enamel wear or gum irritation on sensitive teeth) and can be drying in leave-on/peel-off masks.",
+        "evidenceBasis": "scientific_literature"
+      }
+    ],
+    "sources": ["ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-monofluorophosphate",
+    "name": "Sodium Monofluorophosphate",
+    "normalizedName": "Sodium Monofluorophosphate",
+    "aliases": ["sodium monofluorophosphate", "smfp"],
+    "casNumber": "10163-15-2",
+    "insOrENumber": null,
+    "category": "Active",
+    "function": "Anti-caries fluoride source in oral care",
+    "description": "Fluoride compound commonly used in toothpastes to strengthen tooth enamel.",
+    "knownEvidenceNotes": "Subject to total available fluoride ceilings (typically 1000 ppm in India / 1500 ppm in EU) in OTC oral care.",
+    "potentialConcerns": [
+      {
+        "conditionOrGroup": "Young Children Under 6 (Swallowing / Dental Fluorosis)",
+        "summary": "Swallowing excess fluoride toothpaste during tooth development can contribute to dental fluorosis; supervised pea-sized brushing advisories apply for children under 6.",
+        "evidenceBasis": "regulatory_warning"
+      }
+    ],
+    "sources": ["ev-eu-cosmetics-reg", "ev-cdsco-cosmetics"],
+    "verified": true
+  },
+  {
+    "identifier": "sodium-saccharin",
+    "name": "Sodium Saccharin",
+    "normalizedName": "Sodium Saccharin",
+    "aliases": ["sodium saccharin", "saccharin", "e954", "ins 954"],
+    "casNumber": "128-44-9",
+    "insOrENumber": "E954 / INS 954",
+    "category": "Sweetener",
+    "function": "Non-nutritive sweetener in oral care and foods",
+    "description": "High-intensity sweetener used in toothpastes and sugar-free products.",
+    "knownEvidenceNotes": "Regulated in foods by category; trace levels in rinse-off oral care are widely used.",
+    "potentialConcerns": [],
+    "sources": ["ev-fssai-additives", "ev-cosing-db"],
+    "verified": true
+  },
+  {
+    "identifier": "demo-substance-a",
+    "name": "[DEMO] Sample Substance A",
+    "normalizedName": "Sample Substance A (Demo)",
+    "aliases": ["sample substance a", "demo substance a", "example a"],
+    "casNumber": "000-00-0 (DEMO)",
+    "insOrENumber": null,
+    "category": "Preservative",
+    "function": "Demonstration regulated preservative for limit-utilization showcase",
+    "description": "Synthetic demonstration entry clearly marked to illustrate deterministic limit-utilization math without misrepresenting any real commercial product.",
+    "knownEvidenceNotes": "Demonstration entry only. Not a real regulatory citation.",
+    "potentialConcerns": [],
+    "sources": ["ev-demo-source"],
+    "verified": false
+  }
+]

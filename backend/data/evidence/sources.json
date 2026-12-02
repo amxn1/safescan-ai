@@ -1,0 +1,201 @@
+[
+  {
+    "evidenceId": "ev-eu-cosmetics-reg",
+    "title": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council on Cosmetic Products",
+    "publisher": "European Union (EUR-Lex)",
+    "type": "official_government",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009R1223",
+    "publishedDate": "2009-11-30",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Primary EU regulatory framework establishing Annex II (prohibited), Annex III (restricted), and Annex V (preservatives) concentration ceilings."
+  },
+  {
+    "evidenceId": "ev-cdsco-cosmetics",
+    "title": "Cosmetics Rules, 2020 & BIS IS 4707 Cosmetic Raw Materials Standards",
+    "publisher": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health & Family Welfare, India",
+    "type": "official_government",
+    "url": "https://cdsco.gov.in/opencms/opencms/en/Cosmetics/",
+    "publishedDate": "2020-12-15",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Governs registration, safety requirements, prohibited/restricted ingredient lists, and labeling of cosmetics in India."
+  },
+  {
+    "evidenceId": "ev-fssai-additives",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "publisher": "Food Safety and Standards Authority of India (FSSAI)",
+    "type": "official_government",
+    "url": "https://www.fssai.gov.in/cms/food-safety-and-standards-regulations.php",
+    "publishedDate": "2011-08-05",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Official Indian statutory standards specifying permitted food additives, colours, sweeteners, preservatives, and mandatory label advisories."
+  },
+  {
+    "evidenceId": "ev-eu-food-additives",
+    "title": "Regulation (EC) No 1333/2008 on Food Additives",
+    "publisher": "European Union (EUR-Lex)",
+    "type": "official_government",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+    "publishedDate": "2008-12-16",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Sets EU Union list of approved food additives, conditions of use, and specific labeling requirements."
+  },
+  {
+    "evidenceId": "ev-sccs-phenoxyethanol",
+    "title": "Opinion of the Scientific Committee on Consumer Safety (SCCS) on Phenoxyethanol (SCCS/1575/16)",
+    "publisher": "European Commission Scientific Committee on Consumer Safety",
+    "type": "scientific_publication",
+    "url": "https://health.ec.europa.eu/publications/phenoxyethanol_en",
+    "publishedDate": "2016-10-06",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "SCCS concluded phenoxyethanol is safe as a preservative in cosmetic products at a maximum concentration of 1.0%."
+  },
+  {
+    "evidenceId": "ev-sccs-salicylic",
+    "title": "SCCS Opinion on Salicylic Acid (SCCS/1601/18)",
+    "publisher": "European Commission SCCS",
+    "type": "scientific_publication",
+    "url": "https://health.ec.europa.eu/publications/salicylic-acid_en",
+    "publishedDate": "2018-12-21",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Evaluated safety of salicylic acid across rinse-off hair products (up to 3.0% assessed, 2.0% regulated) and other cosmetic formulations."
+  },
+  {
+    "evidenceId": "ev-sccs-bht",
+    "title": "SCCS Opinion on Butylated Hydroxytoluene (BHT) (SCCS/1636/21)",
+    "publisher": "European Commission SCCS",
+    "type": "scientific_publication",
+    "url": "https://health.ec.europa.eu/publications/butylated-hydroxytoluene-bht_en",
+    "publishedDate": "2021-12-02",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Safety evaluation supporting category-specific maximum concentrations for BHT in cosmetic products."
+  },
+  {
+    "evidenceId": "ev-sccs-retinol",
+    "title": "SCCS Revision of Scientific Opinion on Vitamin A (Retinol, Retinyl Acetate, Retinyl Palmitate) (SCCS/1639/21)",
+    "publisher": "European Commission SCCS",
+    "type": "scientific_publication",
+    "url": "https://health.ec.europa.eu/publications/vitamin-retinol-retinyl-acetate-retinyl-palmitate_en",
+    "publishedDate": "2022-10-25",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Evaluated upper safe concentrations for cosmetic Vitamin A considering aggregate dietary and cosmetic exposure."
+  },
+  {
+    "evidenceId": "ev-efsa-e171",
+    "title": "Safety Assessment of Titanium Dioxide (E171) as a Food Additive",
+    "publisher": "European Food Safety Authority (EFSA Journal)",
+    "type": "scientific_publication",
+    "url": "https://www.efsa.europa.eu/en/efsajournal/pub/6585",
+    "publishedDate": "2021-05-06",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "EFSA panel concluded that E171 could no longer be considered safe when used as a food additive due to unresolved genotoxicity concerns."
+  },
+  {
+    "evidenceId": "ev-who-jrc-aspartame",
+    "title": "Aspartame Hazard and Risk Assessment Results (IARC & JECFA)",
+    "publisher": "World Health Organization (WHO) / JECFA",
+    "type": "scientific_publication",
+    "url": "https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released",
+    "publishedDate": "2023-07-14",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "JECFA reaffirmed the Acceptable Daily Intake (ADI) of 0-40 mg/kg body weight while IARC classified aspartame as Group 2B based on limited evidence."
+  },
+  {
+    "evidenceId": "ev-cir-sls",
+    "title": "Final Report on the Safety Assessment of Sodium Lauryl Sulfate and Ammonium Lauryl Sulfate",
+    "publisher": "Cosmetic Ingredient Review (CIR) / PubMed",
+    "type": "scientific_publication",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12938221/",
+    "publishedDate": "1983-01-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Notes concentration- and duration-dependent skin and ocular irritation potential; safe in brief rinse-off applications and lower leave-on levels."
+  },
+  {
+    "evidenceId": "ev-cir-sles",
+    "title": "Safety Assessment of Alkyl PEG Sulfates (including Sodium Laureth Sulfate) as Used in Cosmetics",
+    "publisher": "Cosmetic Ingredient Review (CIR)",
+    "type": "scientific_publication",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20634505/",
+    "publishedDate": "2010-07-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Found safe for cosmetic use when formulated to be non-irritating and controlled for trace 1,4-dioxane."
+  },
+  {
+    "evidenceId": "ev-cir-glycerin",
+    "title": "Safety Assessment of Glycerin as Used in Cosmetics",
+    "publisher": "Cosmetic Ingredient Review (CIR)",
+    "type": "scientific_publication",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31852336/",
+    "publishedDate": "2019-12-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Concludes glycerin is safe in cosmetics in present practices of use and concentration."
+  },
+  {
+    "evidenceId": "ev-pubmed-niacinamide",
+    "title": "Nicotinamide/Niacinamide Clinical & Cutaneous Tolerance Literature Review",
+    "publisher": "National Library of Medicine (PubMed)",
+    "type": "scientific_publication",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16029679/",
+    "publishedDate": "2005-07-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Documents topical niacinamide tolerance and barrier-function effects across 2%–5% formulations."
+  },
+  {
+    "evidenceId": "ev-pubmed-capb",
+    "title": "Contact Allergy Assessment of Cocamidopropyl Betaine and Trace Impurities",
+    "publisher": "National Library of Medicine (PubMed)",
+    "type": "scientific_publication",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15352915/",
+    "publishedDate": "2004-09-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 5,
+    "excerpt": "Reports contact sensitization associated primarily with manufacturing amine impurities in lower-purity grades."
+  },
+  {
+    "evidenceId": "ev-cosing-db",
+    "title": "European Commission CosIng Cosmetic Ingredient Database",
+    "publisher": "European Commission",
+    "type": "recognized_database",
+    "url": "https://ec.europa.eu/growth/tools-databases/cosing/",
+    "publishedDate": "2026-01-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 3,
+    "excerpt": "Authoritative ingredient INCI nomenclature, CAS numbers, and cosmetic functions database."
+  },
+  {
+    "evidenceId": "ev-pubchem-water",
+    "title": "PubChem Compound Summary: Water (CID 962)",
+    "publisher": "National Center for Biotechnology Information (NCBI)",
+    "type": "recognized_database",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+    "publishedDate": "2026-01-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 3,
+    "excerpt": "Chemical identifier and physical reference record for purified water."
+  },
+  {
+    "evidenceId": "ev-demo-source",
+    "title": "[DEMO] SafeScan Synthetic Reference Rule for Limit Utilization Showcase",
+    "publisher": "SafeScan AI Demo Dataset",
+    "type": "unverified_source",
+    "url": "https://example.org/safescan-demo-rule",
+    "publishedDate": "2026-01-01",
+    "accessedDate": "2026-10-01",
+    "reliability": 1,
+    "excerpt": "Clearly marked synthetic demonstration source illustrating limit utilization percentage calculation.",
+    "isDemo": true
+  }
+]
